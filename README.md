@@ -1,6 +1,6 @@
 <img src="branding/icon.png" alt="Pura Logo" width="125" />
 
-[![verified-by-homebridge](https://img.shields.io/badge/homebridge-verified-blueviolet?color=%23491F59&style=flat)](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)
+[![certified-by-homebridge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/homebridge/plugins/latest/assets/badges/@homebridge-plugins/homebridge-pura.json&style=flat)](https://github.com/homebridge/plugins/wiki/Certified-by-Homebridge)
 
 **A Homebridge plugin for Pura smart fragrance diffusers.**
 
